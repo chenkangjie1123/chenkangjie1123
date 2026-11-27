@@ -1,5 +1,13 @@
-## About Me 👋
+## About Me
 
-I earned my master’s degree in Artificial Intelligence from [Tsinghua University](https://www.tsinghua.edu.cn/en/) <a href="https://www.tsinghua.edu.cn/en/"><sub><img src="./tsinghua.png" width="18" height="18" alt="Tsinghua University logo"></sub></a>, advised by [Prof. Haoqian Wang](https://www.sigs.tsinghua.edu.cn/whq_en/main.htm), and my bachelor’s degree in Navigation Engineering from [Wuhan University](https://en.whu.edu.cn/) <a href="https://en.whu.edu.cn/"><sub><img src="./whu.png" width="18" height="18" alt="Wuhan University logo"></sub></a>. Previously, I interned at [Huawei Noah’s Ark Lab](https://www.noahlab.com.hk/) <sub><img src="./huawei-noah.png" width="18" height="18" alt="Huawei Noah's Ark Lab logo"></sub>, focusing on sparse-view 3D reconstruction. I am currently a researcher in the GWM (Generative World Model) team at <a href="https://www.xpeng.com/"><img src="./xpeng.svg" width="100" height="13" alt="XPENG logo"></a>, focusing on 3D vision, generative models, world models, and world action models.
+🔬 I’m a researcher on the Generative World Model team at [XPENG](https://www.xpeng.com/).
 
-🤝 I welcome collaborations, and you can reach me at [chenkangjie1123@gmail.com](mailto:chenkangjie1123@gmail.com).
+- I study 3D vision, generative models, world models, and world action models.
+- At [Huawei Noah’s Ark Lab](https://www.noahlab.com.hk/), I worked on sparse-view 3D reconstruction as an intern.
+
+🎓 **Education**
+
+- Master’s in Artificial Intelligence, [Tsinghua University](https://www.tsinghua.edu.cn/en/) · Advisor: [Prof. Haoqian Wang](https://www.sigs.tsinghua.edu.cn/whq_en/main.htm)
+- Bachelor’s in Navigation Engineering, [Wuhan University](https://en.whu.edu.cn/)
+
+🤝 Interested in collaborating? Email me at [chenkangjie1123@gmail.com](mailto:chenkangjie1123@gmail.com).
