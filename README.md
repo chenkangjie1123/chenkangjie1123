@@ -1,4 +1,4 @@
-## About Me
+## Hi, I’m Kangjie Chen 👋
 
 🔬 Researcher on the Generative World Model team at [XPENG](https://www.xpeng.com/).<br>
 💡 I study 3D vision, generative models, world models, and world action models.<br>
